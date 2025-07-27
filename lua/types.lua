@@ -38,6 +38,9 @@
 ---@field normalModeSearch boolean
 ---@field searchDisabled boolean
 ---@field previousInputValues { [string]: string }
+---@field previewWin? integer
+---@field previewEnabled boolean
+---@field switchingToPreview boolean
 ---@field currentMatchBuf? integer
 ---@field currentMatchLocation? grug.far.ResultLocation
 
